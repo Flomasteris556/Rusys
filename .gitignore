@@ -1,6 +1,0 @@
-node_modules/
-data/
-*.jsonl
-*.tmp
-.env
-.DS_Store
