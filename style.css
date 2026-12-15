@@ -1,0 +1,42 @@
+:root{--bg:#fff6ee;--card:#fff;--text:#17120d;--muted:#6f635a;--line:#f1d9c4;--accent:#ff7a00;--btn-bg:#17120d;--btn-text:#fff;--blob2:#17120d;--ok-bg:#ffe3c7;--ok-text:#7a3600;--err-bg:#fde8e8;--err-text:#8a1f1f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#120f0d;--card:#1e1917;--text:#fbf3ea;--muted:#a89b90;--line:#3a2f28;--btn-bg:#ff7a00;--btn-text:#17120d;--blob2:#2b2320;--ok-bg:#4a2a0c;--ok-text:#ffd2a6;--err-bg:#3d1f1f;--err-text:#f3b4b4;color-scheme:dark}.logo img{filter:invert(1)}}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:ui-rounded,"Nunito","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.5;overflow-x:hidden}
+.deco{position:fixed;border-radius:50%;pointer-events:none;z-index:0}
+.deco.a{width:230px;height:230px;background:var(--accent);top:-120px;left:-90px}
+.deco.b{width:200px;height:200px;background:var(--blob2);top:-100px;right:-80px}
+.deco.c{width:230px;height:230px;background:var(--blob2);bottom:-120px;left:-100px}
+.deco.d{width:210px;height:210px;background:var(--accent);bottom:-110px;right:-90px}
+.deco.r{width:150px;height:150px;border:3px solid var(--accent);top:70px;right:-60px;opacity:.7}
+main{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:34px 18px 60px}
+.logo{display:flex;justify-content:center;margin-bottom:14px}
+.logo img{width:230px;max-width:70%;height:auto}
+.heroWrap{text-align:center;margin:0 0 8px}
+h1{display:inline-block;margin:0;font-size:1.9rem;font-style:italic;font-weight:900;line-height:1.15;background:var(--accent);color:#17120d;padding:12px 26px;border-radius:46px 70px 54px 64px/56px 44px 64px 50px;transform:rotate(-2deg)}
+.sub{text-align:center;color:var(--muted);font-weight:700;margin:14px 0 22px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:22px}
+label{display:block;font-weight:800;margin:0 0 6px;padding-left:6px}
+input{width:100%;font:inherit;font-weight:700;font-size:1.15rem;padding:14px 18px;border:2px solid var(--line);border-radius:999px;background:var(--bg);color:var(--text)}
+input:focus{outline:3px solid var(--accent);outline-offset:1px}
+.field{margin-bottom:16px}
+button{width:100%;font:inherit;font-size:1.2rem;font-weight:900;font-style:italic;padding:15px;border:0;border-radius:999px;background:var(--btn-bg);color:var(--btn-text);cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+button.ghost{background:var(--card);color:var(--muted);border:2px solid var(--line);font-size:.95rem;font-weight:800;font-style:normal;padding:10px}
+.msg{margin-top:14px;padding:12px 18px;border-radius:22px;display:none;font-weight:700}
+.msg.ok{display:block;background:var(--ok-bg);color:var(--ok-text)}
+.msg.err{display:block;background:var(--err-bg);color:var(--err-text)}
+.row{display:flex;gap:10px;margin-top:12px}.row button,.row input{flex:1}
+h2{font-size:1.2rem;font-style:italic;font-weight:900;margin:0 0 10px}
+h3{font-size:1.1rem;font-weight:800;margin:18px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+h3 span{color:var(--muted);font-weight:700;font-size:.95rem}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;gap:14px;padding:10px 4px;border-bottom:2px dotted var(--line);font-weight:700}
+li time{color:var(--accent);font-variant-numeric:tabular-nums;min-width:3.4em;font-weight:800}
+.empty{color:var(--muted);padding:10px 4px;font-weight:700}
+li .nm{flex:1;word-break:break-word}
+button.del{width:auto;font-style:normal;font-size:1.2rem;line-height:1;padding:2px 12px;background:transparent;color:var(--muted);border:2px solid var(--line)}
+.note{text-align:center;color:var(--muted);font-size:.85rem;margin:14px 8px 0}
+[hidden]{display:none!important}
+.link{display:block;text-align:center;margin-top:16px;color:var(--muted);font-weight:700;font-size:.9rem}
+.warn{margin-top:12px;padding:10px 14px;border-radius:18px;background:var(--ok-bg);color:var(--ok-text);font-weight:700;font-size:.9rem}
